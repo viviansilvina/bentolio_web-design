@@ -1,0 +1,58 @@
+.body{
+    background: var(--Background, #F9F1F0);
+    color: black
+}
+.header {
+    padding: 25px 25px 25px 24px;
+    width: auto;
+    margin: 0 auto;
+    height: auto;
+}
+
+.navbar{
+    display: flex;
+    padding: 0 25px 0 24px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--Primary, #FADCD9);
+    border-radius: var(--Rounded, 20px);
+    justify-content: space-between;
+}
+
+.navbar .menu{
+    color: var(--Text, #000);
+    font-family: Gilroy;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+}
+.navbar ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 50px;
+    display: flex;
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+}
+
+.navbar .logo i{
+    font-family: Gilroy;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 300;
+    line-height: normal;
+    text-transform: uppercase;
+}
+.navbar .logo b{
+    font-family: Gilroy;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+}
